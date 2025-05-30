@@ -1,11 +1,8 @@
-# Java Design Patterns Collection
+# Java Design Patterns – Practical Examples & Beyond
 
-This repository contains practical and minimal Java implementations of the most common **Object-Oriented Design Patterns**, grouped by category: **Creational**, **Structural**, and **Behavioral**.
+This repository contains practical and minimal Java implementations of common **Object-Oriented Design Patterns**, starting with the classic **Gang of Four (GoF)** patterns grouped by category: **Creational**, **Structural**, and **Behavioral**.
 
-The goal is to provide:
-- Simple, self-contained code examples for each pattern
-- Clear and concise explanations of each pattern’s intent, structure, and real-world usage
-- A base template for learning, teaching, or applying these patterns in real projects
+It is designed as a comprehensive resource that can be extended to include other categories of design patterns beyond GoF, such as concurrency patterns, architectural patterns, and enterprise patterns.
 
 ---
 
@@ -16,7 +13,7 @@ The patterns are organized by category into separate folders. Each pattern conta
 - A `README.md` – describing the pattern’s intent, structure, use cases, and class diagram (if applicable)
 
 ```
-design-patterns/
+java-design-patterns/
 ├── creational/
 │ ├── singleton/
 │ │ ├── Singleton.java
@@ -49,6 +46,11 @@ design-patterns/
 │ ├── template-method/
 │ └── visitor/
 │
+├── (future categories can be added here)
+├── concurrency/
+├── architectural/
+├── enterprise/
+│
 └── README.md ← (this file)
 ```
 
@@ -56,8 +58,8 @@ design-patterns/
 
 ## 📌 Naming Conventions
 
-- All directory names and file names are in `kebab-case` and `PascalCase` respectively.
-- Class names are aligned with standard Java conventions.
+- All directory names and file names use `kebab-case` and `PascalCase` respectively.
+- Class names follow standard Java conventions.
 - Each pattern folder may contain:
   - `PatternName.java` – core implementation
   - `Client.java` or `Main.java` – usage demo
@@ -65,56 +67,67 @@ design-patterns/
 
 ---
 
-## 🧠 Categories of Design Patterns
+## 🧠 Categories of Design Patterns Included
 
-### 1. Creational Patterns
-Deal with object creation mechanisms:
-- Singleton
-- Factory Method
-- Abstract Factory
-- Builder
-- Prototype
+### 1. Creational Patterns  
+Deal with object creation mechanisms:  
+- Singleton  
+- Factory Method  
+- Abstract Factory  
+- Builder  
+- Prototype  
 - Object Pool
 
-### 2. Structural Patterns
-Deal with object composition:
-- Adapter
-- Bridge
-- Composite
-- Decorator
-- Facade
-- Flyweight
+### 2. Structural Patterns  
+Deal with object composition:  
+- Adapter  
+- Bridge  
+- Composite  
+- Decorator  
+- Facade  
+- Flyweight  
 - Proxy
 
-### 3. Behavioral Patterns
-Deal with object interaction and responsibility delegation:
-- Chain of Responsibility
-- Command
-- Interpreter
-- Iterator
-- Mediator
-- Memento
-- Observer
-- State
-- Strategy
-- Template Method
+### 3. Behavioral Patterns  
+Deal with object interaction and responsibility delegation:  
+- Chain of Responsibility  
+- Command  
+- Interpreter  
+- Iterator  
+- Mediator  
+- Memento  
+- Observer  
+- State  
+- Strategy  
+- Template Method  
 - Visitor
+
+---
+
+## 🚀 Future Extensions (Planned)
+
+This repository is designed to grow. Possible future categories include:  
+- **Concurrency Patterns** (e.g. Thread Pool, Future, Active Object)  
+- **Architectural Patterns** (e.g. MVC, Microkernel, Event-Driven Architecture)  
+- **Enterprise Patterns** (e.g. Repository, Unit of Work, Domain-Driven Design)  
+
+Contributions and suggestions are very welcome!
 
 ---
 
 ## 🛠 Requirements
 
-- Java 8+ (recommend using Java 17 or later)
-- A Java IDE or `javac + java` for command-line compilation
+- Java 8+ (recommended Java 17 or later)  
+- A Java IDE or command-line tools (`javac` + `java`)
 
 ---
 
 ## 💡 Contribution Guide
 
-If you’d like to contribute:
-- Follow the structure and naming style used in this repo
-- Add a clear `README.md` for any new pattern
-- Keep implementations minimal and focused on the core idea
+If you’d like to contribute:  
+- Follow the existing structure and naming style  
+- Add a clear `README.md` for any new pattern  
+- Keep implementations minimal and focused on the core concept
 
 ---
 
@@ -140,12 +153,11 @@ The following books and online resources have been referenced or are highly reco
 - **[Oracle Java Documentation](https://docs.oracle.com/en/java/)**  
   Official documentation for Java language features and standard libraries.
 
-
 ---
 
 ## 📜 License
 
-MIT License. You’re free to use this code in learning, teaching, or production with attribution.
+MIT License. You’re free to use this code for learning, teaching, or production with attribution.
 
 ---
 
