@@ -154,6 +154,16 @@ The following books and online resources have been referenced or are highly reco
 
 ---
 
+## 📚 Learning Roadmap
+
+See the full day-by-day learning plan in [`LEARNING_PLAN.md`](./LEARNING_PLAN.md), including:
+- 6-week detailed plan
+- Review days
+- Refactor sessions
+- Mini projects for practice
+
+---
+
 ## 📜 License
 
 MIT License. You’re free to use this code for learning, teaching, or production with attribution.
