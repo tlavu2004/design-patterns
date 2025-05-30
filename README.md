@@ -8,9 +8,9 @@ It is designed as a comprehensive resource that can be extended to include other
 
 ## 📁 Repository Structure
 
-The patterns are organized by category into separate folders. Each pattern contains:
-- Java source code (`.java`) – with minimal setup, ready to run
-- A `README.md` – describing the pattern’s intent, structure, use cases, and class diagram (if applicable)
+The patterns are organized by category into separate folders. Each pattern folder contains:
+- Java source code (`.java`) – minimal setup, ready to run
+- A `README.md` – describing the pattern’s intent, structure, use cases, and class diagrams (if applicable)
 
 ```
 java-design-patterns/
@@ -46,8 +46,7 @@ java-design-patterns/
 │ ├── template-method/
 │ └── visitor/
 │
-├── (future categories can be added here)
-├── concurrency/
+├── concurrency/                  # future categories can be added here
 ├── architectural/
 ├── enterprise/
 │
@@ -107,9 +106,9 @@ Deal with object interaction and responsibility delegation:
 ## 🚀 Future Extensions (Planned)
 
 This repository is designed to grow. Possible future categories include:  
-- **Concurrency Patterns** (e.g. Thread Pool, Future, Active Object)  
-- **Architectural Patterns** (e.g. MVC, Microkernel, Event-Driven Architecture)  
-- **Enterprise Patterns** (e.g. Repository, Unit of Work, Domain-Driven Design)  
+- **Concurrency Patterns** (e.g., Thread Pool, Future, Active Object)  
+- **Architectural Patterns** (e.g., MVC, Microkernel, Event-Driven Architecture)  
+- **Enterprise Patterns** (e.g., Repository, Unit of Work, Domain-Driven Design)  
 
 Contributions and suggestions are very welcome!
 
