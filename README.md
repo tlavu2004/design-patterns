@@ -45,6 +45,8 @@ For a short path, start with Strategy, then explore Adapter, Decorator, Observer
 
 ## Adding a lesson
 
+Copy the [lesson template](templates/lesson/README.md) into the pattern directory as `README.md`. Replace the prompts, add a row to [Lessons](#lessons) and link the pattern name in [Progress](PROGRESS.md). Keep starter exercises clearly labeled until the commands work.
+
 Use `<category>/<pattern>/<language>/`, for example `behavioral/strategy/python/`. Choose `creational`, `structural` or `behavioral` and use kebab-case for pattern names. Keep the problem, trade-offs, exercise and shared cases at the pattern level.
 
 Add a language directory when you have code to run. For TypeScript, Go or Rust, use `typescript/`, `go/` or `rust/`. Follow the language's conventions, document the toolchain and run command, and check the same inputs and outputs. See the [Java notes](JAVA.md) for Java-specific guidance.
