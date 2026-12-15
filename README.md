@@ -58,6 +58,8 @@ Use Conventional Commits with a scope, for example `feat(strategy): add Go shipp
 - [Design Patterns in Vietnamese](https://github.com/nguyenphuc22/Design-Patterns)
 - [Refactoring Guru pattern catalog](https://refactoring.guru/design-patterns/catalog)
 - [Java Design Patterns](https://java-design-patterns.com/patterns/) — Explore patterns through Java examples and use cases.
+- [TypeScript Design Patterns](https://refactoring.guru/design-patterns/typescript) — See how TypeScript interfaces and classes express classic patterns.
+- [Go Design Patterns](https://refactoring.guru/design-patterns/go) — Explore how Go uses structs and interfaces to implement patterns.
 - [Python Design Patterns](https://python-patterns.guide/) — Compare classic patterns with idiomatic Python solutions.
 - [Rust Design Patterns](https://rust-unofficial.github.io/patterns/) — Explore Rust idioms, design patterns and common pitfalls.
 
