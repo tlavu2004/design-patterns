@@ -33,6 +33,8 @@ Each command should print `4 cases passed`. If the program cannot find `cases.cs
 
 ## How to study
 
+Open the [study plan](LEARNING_PLAN.md) to choose a session and the [progress tracker](PROGRESS.md) to record your work. The lesson table above describes available code. Your tracker starts blank.
+
 1. Read the problem and write the simplest solution you can before opening the example.
 2. Apply the new requirement. Mark the lines you had to change.
 3. Run the shared cases. Compare your solution with one implementation and explain where the decision now lives.

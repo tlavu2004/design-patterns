@@ -6,6 +6,8 @@ Start with the [Strategy walkthrough](behavioral/strategy/README.md) to learn th
 
 Pick a primary language. On review days, repeat one exercise in another language and compare the design choices. Keep a short note on the requirement, the alternative you tried and the cost of the pattern.
 
+After each session, update [Progress](PROGRESS.md). Use the session number even if you study out of order. Session 33 covers two patterns, so assess each separately. Record projects and review sessions in the [study log](PROGRESS.md#study-log).
+
 ## Week 1–2: **Creational Patterns**
 | Day   | Pattern          | Notes                              |
 |-------|------------------|------------------------------------|
